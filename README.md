@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/shivek555/LeetCode/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3850-count-sequences-to-k](https://github.com/shivek555/LeetCode/tree/master/3850-count-sequences-to-k) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/shivek555/LeetCode/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/shivek555/LeetCode/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3870-count-commas-in-range](https://github.com/shivek555/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/shivek555/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/shivek555/LeetCode/tree/master/3886-sum-of-sortable-integers) |
@@ -637,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/shivek555/LeetCode/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/shivek555/LeetCode/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3850-count-sequences-to-k](https://github.com/shivek555/LeetCode/tree/master/3850-count-sequences-to-k) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/shivek555/LeetCode/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivek555/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Queue
 |  |
